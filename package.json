@@ -13,7 +13,7 @@
   },
   "devDependencies": {
     "@biomejs/biome": "^1.9.4",
-    "@tscircuit/props": "^0.0.497",
+    "@tscircuit/props": "^0.0.545",
     "@types/bun": "latest",
     "tscircuit": "^0.0.1510"
   },
